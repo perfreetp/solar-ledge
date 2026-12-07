@@ -1,0 +1,29 @@
+{
+  "name": "terraced-field-3d",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "按年代与地形切分丘块、编辑田埂与水渠的三维场景系统 (React + three.js + three-mesh-bvh)",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview --host 127.0.0.1 --port 4173",
+    "smoke": "tsx scripts/smoke.ts"
+  },
+  "dependencies": {
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "three": "0.169.0",
+    "three-mesh-bvh": "0.8.3"
+  },
+  "devDependencies": {
+    "@types/react": "18.3.12",
+    "@types/react-dom": "18.3.1",
+    "@types/three": "0.169.0",
+    "@vitejs/plugin-react": "4.3.4",
+    "playwright-core": "^1.49.1",
+    "tsx": "4.19.2",
+    "typescript": "5.6.3",
+    "vite": "5.4.11"
+  }
+}

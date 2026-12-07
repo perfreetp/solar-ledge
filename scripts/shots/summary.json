@@ -1,0 +1,185 @@
+{
+  "checks": [
+    {
+      "name": "引擎就绪",
+      "ok": true,
+      "extra": ""
+    },
+    {
+      "name": "WebGL 画布已创建",
+      "ok": true,
+      "extra": "{\"w\":1600,\"h\":1000}"
+    },
+    {
+      "name": "渲染调用 > 0",
+      "ok": true,
+      "extra": "calls=252 tris=194589"
+    },
+    {
+      "name": "默认年代 1985",
+      "ok": true,
+      "extra": "era-1985"
+    },
+    {
+      "name": "埂网 49 条",
+      "ok": true,
+      "extra": "ridges=49"
+    },
+    {
+      "name": "丘块数量合理",
+      "ok": true,
+      "extra": "blocks=50"
+    },
+    {
+      "name": "示例渠 18 落点",
+      "ok": true,
+      "extra": "points=18"
+    },
+    {
+      "name": "坡度报告 17 段",
+      "ok": true,
+      "extra": "reports=17"
+    },
+    {
+      "name": "检出 1 段逆坡",
+      "ok": true,
+      "extra": "adverse=1"
+    },
+    {
+      "name": "穿越点 8 处",
+      "ok": true,
+      "extra": "crossings=8"
+    },
+    {
+      "name": "覆盖丘块 > 0",
+      "ok": true,
+      "extra": "covered=9"
+    },
+    {
+      "name": "三维标签已生成",
+      "ok": true,
+      "extra": "labels=10"
+    },
+    {
+      "name": "UI 含逆坡文案",
+      "ok": true,
+      "extra": ""
+    },
+    {
+      "name": "UI 含跌水文案",
+      "ok": true,
+      "extra": ""
+    },
+    {
+      "name": "UI 含年代按钮",
+      "ok": true,
+      "extra": ""
+    },
+    {
+      "name": "切换 2024 后埂数 19",
+      "ok": true,
+      "extra": "{\"eraId\":\"era-2024\",\"ridges\":19,\"blocks\":19,\"crossings\":6}"
+    },
+    {
+      "name": "切换 1958 后埂数 ~151",
+      "ok": true,
+      "extra": "{\"eraId\":\"era-1958\",\"ridges\":151,\"blocks\":147}"
+    },
+    {
+      "name": "找到屏幕中央附近的田埂控制点",
+      "ok": true,
+      "extra": "{\"x\":795.9567595153197,\"y\":537.0249911370053,\"ridgeId\":\"ridge-c-4-1\"}"
+    },
+    {
+      "name": "鼠标拖埂使控制点移动 > 1m",
+      "ok": true,
+      "extra": "moved=25.65m"
+    },
+    {
+      "name": "拖埂后选中该田埂",
+      "ok": true,
+      "extra": "ridge-c-4-1"
+    },
+    {
+      "name": "拖拽后场景仍在渲染",
+      "ok": true,
+      "extra": "calls=259"
+    },
+    {
+      "name": "宽度滑块把全部田埂统一加宽",
+      "ok": true,
+      "extra": "{\"min\":2.25,\"max\":2.25,\"global\":2.25}"
+    },
+    {
+      "name": "找到逆坡落点手柄",
+      "ok": true,
+      "extra": "{\"pi\":9,\"handle\":{\"x\":640.5107387123562,\"y\":607.26516185991},\"ground\":{\"x\":640.9949673446246,\"y\":612.6521586892118},\"adverseBefore\":1}"
+    },
+    {
+      "name": "拖点吸附后逆坡消除",
+      "ok": true,
+      "extra": "adverse=0"
+    },
+    {
+      "name": "覆盖开关可切换",
+      "ok": true,
+      "extra": "showCoverage=false"
+    },
+    {
+      "name": "找到可点击的丘块",
+      "ok": true,
+      "extra": "{\"x\":898.326211633187,\"y\":473.4423157358489,\"id\":\"Q009\",\"minD\":10.56185477927795}"
+    },
+    {
+      "name": "点击丘块后选中并显示详情",
+      "ok": true,
+      "extra": "{\"kind\":\"block\",\"id\":\"Q009\",\"intake\":\"cross-4 跌水缺口\",\"covered\":true}"
+    },
+    {
+      "name": "无未捕获页面异常",
+      "ok": true,
+      "extra": ""
+    },
+    {
+      "name": "无失败网络请求",
+      "ok": true,
+      "extra": ""
+    },
+    {
+      "name": "无 404 资源",
+      "ok": true,
+      "extra": ""
+    },
+    {
+      "name": "无实质性 console.error",
+      "ok": true,
+      "extra": ""
+    }
+  ],
+  "initial": {
+    "ready": true,
+    "eraId": "era-1985",
+    "ridgeCount": 49,
+    "contourRidges": 13,
+    "crossRidges": 36,
+    "blockCount": 50,
+    "coveredCount": 9,
+    "canalPoints": 18,
+    "reports": 17,
+    "adverse": 1,
+    "crossings": 8,
+    "labels": 10,
+    "canvas": {
+      "w": 1600,
+      "h": 1000
+    },
+    "renderCalls": 252,
+    "triangles": 194589
+  },
+  "errorSummary": {
+    "consoleErrors": [],
+    "pageErrors": [],
+    "failedRequests": [],
+    "notFound": []
+  }
+}
